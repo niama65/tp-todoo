@@ -1,0 +1,17 @@
+# Fichiers générés par Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.slnx
+
+# Dossiers temporaires
+.vs/
+bin/
+obj/
+TestResults/
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.temp
